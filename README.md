@@ -10,3 +10,5 @@ https://gunesserenay.github.io/dartnival-site/
   License, `assets/fonts/Bungee-OFL.txt`).
 
 The app-ads.txt file for AdMob lives at the root of the domain, in the `gunesserenay.github.io` repository.
+- `tools/board_svg.py`: draws the home page's dartboard (the game's edgeless board) as SVG from the game's
+  board numbers; paste its output over the `<svg class="feature-art board">` in `index.html`.

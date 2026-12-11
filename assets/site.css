@@ -142,9 +142,9 @@ a.store:hover, a.store:focus-visible { background: #EA4A53; color: var(--text); 
   padding: 20px 18px 14px; border-radius: 18px;
   background: rgba(42, 28, 71, 0.86); border: 2px solid var(--line);
 }
-.feature-art { display: flex; align-items: center; justify-content: center; height: 120px; margin: 0 auto 6px; }
-img.feature-art { height: 120px; object-fit: contain; }
-img.feature-art.board { width: 120px; height: 120px; filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.5)); }
+.feature-art { display: flex; align-items: center; justify-content: center; height: 140px; margin: 0 auto 6px; }
+img.feature-art { height: 140px; object-fit: contain; }
+svg.feature-art.board { display: block; width: 140px; height: 140px; filter: drop-shadow(0 5px 5px rgba(10, 4, 16, 0.6)); }
 .feature-art.icons { gap: 8px; }
 .feature-art.icons img { width: 52px; height: 52px; }
 .feature-art.masters img {
