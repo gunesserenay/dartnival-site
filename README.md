@@ -1,0 +1,11 @@
+# dartnival-site
+
+The web pages of **Dartnival: Dart Roguelite**, served by GitHub Pages at
+https://gunesserenay.github.io/dartnival-site/
+
+- `index.html`: the game's page; the store buttons become links at launch (see the comment in the file).
+- `privacy.html`, `support.html`, `terms.html`: in English and Turkish. The game's Settings and Golden
+  Invitation pages link to them, and so do the store listings.
+- `assets/`: styles, the app icon, and the Bungee font (SIL Open Font License, `assets/fonts/Bungee-OFL.txt`).
+
+The app-ads.txt file for AdMob lives at the root of the domain, in the `gunesserenay.github.io` repository.
