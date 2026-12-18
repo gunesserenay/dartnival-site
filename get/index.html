@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dartnival: Dart Roguelite</title>
+<meta name="description" content="Dartnival, a dart roguelite at the night fair for iPhone and Android. Rule-breaking upgrades turn a single 20 into 20,000.">
+<meta name="theme-color" content="#1C1433">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dartnival: Dart Roguelite">
+<meta property="og:description" content="A dart roguelite at the night fair. Rule-breaking upgrades turn a single 20 into 20,000.">
+<meta property="og:url" content="https://gunesserenay.github.io/dartnival-site/get/">
+<meta property="og:image" content="https://gunesserenay.github.io/dartnival-site/assets/icon-512.png">
+<link rel="canonical" href="https://gunesserenay.github.io/dartnival-site/">
+<link rel="icon" type="image/png" href="../assets/favicon-64.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script>
+  // The one link every share from the game carries (the game's "Tell a friend" and "Share"): an iPhone or an iPad
+  // goes to the App Store, an Android phone to Google Play, anything else to the home page. Before launch the store
+  // pages don't exist, so LIVE stays false and everyone goes to the home page. At launch (M4-14), set LIVE to true,
+  // together with the home page's store buttons.
+  var LIVE = false;
+  var APP_STORE = "https://apps.apple.com/app/id6844438194";
+  var GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.moonsunapp.dartnival";
+  var HOME = "../";
+  (function () {
+    var agent = navigator.userAgent || "";
+    // iPadOS asks for desktop pages as a Mac: a Mac with a touch screen is an iPad.
+    var apple = /iPhone|iPad|iPod/.test(agent) || (/Macintosh/.test(agent) && navigator.maxTouchPoints > 1);
+    var android = /Android/.test(agent);
+    location.replace(!LIVE ? HOME : apple ? APP_STORE : android ? GOOGLE_PLAY : HOME);
+  })();
+</script>
+</head>
+<body>
+<!-- Seen only without JavaScript, and by link previews (they read the og: lines above). -->
+<main class="home">
+  <div class="listing-card">
+    <div class="listing">
+      <img class="app-icon" src="../assets/icon-256.png" width="112" height="112" alt="Dartnival app icon">
+      <div class="listing-text">
+        <strong class="app-name">Dartnival: Dart Roguelite</strong>
+        <span class="dev">moonsunapp</span>
+        <span class="price">Free · In-app purchases</span>
+        <span class="price" lang="tr">Ücretsiz · Uygulama içi satın alım</span>
+      </div>
+    </div>
+    <p class="look"><a href="../">Dartnival's page · <span lang="tr">Dartnival'in sayfası</span></a></p>
+  </div>
+</main>
+</body>
+</html>
