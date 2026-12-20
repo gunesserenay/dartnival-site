@@ -17,7 +17,7 @@
       <span class="bulbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
       <span class="name">Dartnival</span>
     </a>
-    <p class="meta">Privacy Policy · Gizlilik Politikası<br>Effective / Yürürlük: 11 December 2026</p>
+    <p class="meta">Privacy Policy · Gizlilik Politikası<br>Effective / Yürürlük: 20 December 2026</p>
   </header>
 
   <nav class="lang" aria-label="Language">
@@ -35,17 +35,18 @@
     </p>
     <p>
       In short: Dartnival has <strong>no accounts</strong>. We never ask for your name, email address or phone
-      number, and we do not sell your data. The game can be played offline. Two services are used: Google AdMob
-      to show ads and RevenueCat to process purchases. What they collect is described below.
+      number, and we do not sell your data. The game can be played offline. Three services are used: Google AdMob
+      to show ads, RevenueCat to process purchases, and Google's Firebase to understand how the game is played,
+      report crashes and adjust some of the game's values. What they collect is described below.
     </p>
 
     <h3>1. Data that stays on your device</h3>
     <p>
       Your progress (beaten masters, unlocked boards and difficulty levels, your collection), your tickets,
       the run in progress, your daily challenge results, your settings (such as language, sound, vibration and
-      left-hand mode) and a copy of your purchases are stored only on your device. We do not receive them.
-      Deleting the game deletes them. Purchases that last (the Golden Invitation and the Starter Pack's board)
-      can be restored; tickets cannot.
+      left-hand mode) and a copy of your purchases are stored only on your device. We do not receive them;
+      Firebase Analytics receives only the game events described in section 2. Deleting the game deletes them.
+      Purchases that last (the Golden Invitation and the Starter Pack's board) can be restored; tickets cannot.
     </p>
 
     <h3>2. Data collected by services we use</h3>
@@ -69,6 +70,29 @@
           <td data-label="Why">To process and restore in-app purchases (the Golden Invitation, the Starter Pack and ticket
             packs).</td>
         </tr>
+        <tr>
+          <td><strong>Firebase Analytics</strong> (Google Analytics for Firebase)</td>
+          <td data-label="What it collects">A random app instance ID, your device's advertising ID (on iOS only if you allow
+            tracking), a coarse location derived from your masked IP address, device and app information, sessions
+            and screens, purchase events on iOS, and game events (for example when a run starts and ends, the board,
+            the difficulty level, the region reached, the score and how long the run took).</td>
+          <td data-label="Why">To understand how the game is played (for example how long a run takes and which boards are
+            chosen) and to improve it. We do not use Analytics data for advertising.</td>
+        </tr>
+        <tr>
+          <td><strong>Firebase Crashlytics</strong> (Google)</td>
+          <td data-label="What it collects">When the game crashes or hits an error: the error's stack trace, the device's state at
+            that moment (model, operating system, memory and storage, whether it is rooted or jailbroken), the game's
+            version, a random installation ID and the game events just before the error.</td>
+          <td data-label="Why">To find and fix crashes and errors.</td>
+        </tr>
+        <tr>
+          <td><strong>Firebase Remote Config</strong> (Google)</td>
+          <td data-label="What it collects">A random installation ID, and your device's country, language, time zone and
+            operating system version.</td>
+          <td data-label="Why">To adjust some of the game's values (for example a board's rule or an event's dates) without an
+            app update.</td>
+        </tr>
       </tbody>
     </table>
     </div>
@@ -77,24 +101,30 @@
       or bank details.
     </p>
     <p>
-      Dartnival does not currently use analytics or crash reporting services. If we add them, we will update
-      this policy before they are used.
+      <strong>Legal bases.</strong> Where the GDPR or a similar law applies, we rely on your consent for
+      personalized ads and, in the EEA, the UK and Switzerland, for Analytics; on our legitimate interests for
+      showing and measuring ads that are not personalized, preventing fraud, understanding how the game is
+      played (Analytics elsewhere), finding and fixing crashes and adjusting the game's values; and on our
+      contract with you for processing and restoring purchases.
     </p>
 
     <h3>3. Your choices</h3>
     <ul>
       <li><strong>Consent in the EEA, UK and Switzerland:</strong> before ads use your data, the game shows
-        Google's consent form (in the main menu, after your first game). You can change your choice at any time
-        in <em>Settings → Privacy options</em>.</li>
+        Google's consent form; your choice there also applies to Firebase Analytics. You can change it at any
+        time in <em>Settings → Privacy options</em>. If you do not consent, Analytics works in Google's consent
+        mode, without using identifiers on your device.</li>
       <li><strong>Tracking on iOS:</strong> the game asks for permission before using your advertising
-        identifier (IDFA): Google shows a short explanation, then iOS asks. If you decline, ads are not
-        personalized based on tracking. You can change this in iOS Settings → Privacy &amp; Security →
-        Tracking.</li>
+        identifier (IDFA): Google shows a short explanation, then iOS asks. If you decline, neither ads nor
+        Analytics receive the IDFA, and ads are not personalized based on tracking. You can change this in iOS
+        Settings → Privacy &amp; Security → Tracking.</li>
       <li><strong>Advertising ID on Android:</strong> you can reset or delete it in your device's settings
         (Google → Ads, or Privacy → Ads).</li>
       <li><strong>Rewarded ads are optional:</strong> they play only when you tap to watch one.</li>
       <li><strong>No ads:</strong> the Golden Invitation, a one-time purchase, removes the ads between runs and
         gives you the rewards without watching ads.</li>
+      <li><strong>Crash reports and Remote Config</strong> work whatever you choose: they use no advertising ID
+        and are needed to keep the game working.</li>
     </ul>
     <p>
       Where the law requires your consent for a certain use of data, we ask for it first.
@@ -109,14 +139,17 @@
       <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
       <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
       <li><a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a></li>
+      <li><a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></li>
     </ul>
 
     <h3>5. International transfers and retention</h3>
     <p>
-      Google and RevenueCat may process data on servers outside your country, including in the United States,
-      with the safeguards described in their policies. Data is kept only as long as needed for the purposes
-      above: advertising data according to Google's retention policies; purchase records as long as needed to
-      restore your purchases and meet legal obligations.
+      Google (AdMob and Firebase) and RevenueCat may process data on servers outside your country, including in
+      the United States, with the safeguards described in their policies. Data is kept only as long as needed
+      for the purposes above: advertising data according to Google's retention policies; Analytics event data
+      for 14 months, after which only aggregated reports remain; crash reports for 90 days; the random
+      installation ID that Firebase uses for Remote Config until it is deleted; purchase records as long as
+      needed to restore your purchases and meet legal obligations.
     </p>
 
     <h3>6. Your rights</h3>
@@ -124,8 +157,8 @@
       Depending on where you live (for example under the GDPR or Türkiye's KVKK), you may have the right to
       access, correct, delete or object to the processing of your data, and to withdraw consent. Because the
       game has no accounts, the data above is linked only to random identifiers and your device's advertising
-      ID, not to your name. To make a request, contact us at the address below. You also have the right to
-      complain to your local data protection authority.
+      ID, not to your name. Deleting the game stops all collection. To make a request, contact us at the
+      address below. You also have the right to complain to your local data protection authority.
     </p>
 
     <h3>7. Children</h3>
@@ -159,18 +192,20 @@
     </p>
     <p>
       Kısaca: Dartnival'de <strong>hesap yoktur</strong>. Adınızı, e-posta adresinizi ya da telefon numaranızı
-      hiçbir zaman istemeyiz ve verilerinizi satmayız. Oyun çevrimdışı oynanabilir. İki hizmet kullanılır:
-      reklam göstermek için Google AdMob, satın almaları işlemek için RevenueCat. Topladıkları veriler aşağıda
-      açıklanmıştır.
+      hiçbir zaman istemeyiz ve verilerinizi satmayız. Oyun çevrimdışı oynanabilir. Üç hizmet kullanılır:
+      reklam göstermek için Google AdMob, satın almaları işlemek için RevenueCat; oyunun nasıl oynandığını
+      anlamak, çökmeleri raporlamak ve oyunun bazı değerlerini ayarlamak için de Google'ın Firebase'i.
+      Topladıkları veriler aşağıda açıklanmıştır.
     </p>
 
     <h3>1. Cihazınızda kalan veriler</h3>
     <p>
       İlerlemeniz (yendiğiniz ustalar, açtığınız tahtalar ve zorluk kademeleri, koleksiyonunuz), biletleriniz,
       süren koşunuz, günlük meydan okuma sonuçlarınız, ayarlarınız (dil, ses, titreşim, sol el modu gibi) ve
-      satın almalarınızın bir kopyası yalnızca cihazınızda saklanır. Bu veriler bize ulaşmaz. Oyunu silmek
-      onları da siler. Kalıcı satın almalar (Altın Davetiye ve Başlangıç paketinin tahtası) geri yüklenebilir;
-      biletler geri yüklenemez.
+      satın almalarınızın bir kopyası yalnızca cihazınızda saklanır. Bu veriler bize ulaşmaz; Firebase
+      Analytics'e yalnızca 2. bölümde anlatılan oyun olayları gider. Oyunu silmek onları da siler. Kalıcı
+      satın almalar (Altın Davetiye ve Başlangıç paketinin tahtası) geri yüklenebilir; biletler geri
+      yüklenemez.
     </p>
 
     <h3>2. Kullandığımız hizmetlerin topladığı veriler</h3>
@@ -195,6 +230,29 @@
           <td data-label="Neden">Oyun içi satın almaları (Altın Davetiye, Başlangıç paketi ve bilet paketleri) işlemek ve geri
             yüklemek.</td>
         </tr>
+        <tr>
+          <td><strong>Firebase Analytics</strong> (Google Analytics for Firebase)</td>
+          <td data-label="Ne toplar">Rastgele bir uygulama örneği kimliği, cihazınızın reklam kimliği (iOS'ta yalnızca
+            izlemeye izin verirseniz), maskelenmiş IP adresinizden çıkarılan kaba konum, cihaz ve oyun bilgisi,
+            oturumlar ve ekranlar, iOS'ta satın alma olayları ve oyun olayları (örneğin bir koşunun başlaması ve
+            bitmesi, tahta, zorluk kademesi, ulaşılan bölge, skor ve koşunun süresi).</td>
+          <td data-label="Neden">Oyunun nasıl oynandığını anlamak (örneğin bir koşunun ne kadar sürdüğünü, hangi tahtaların
+            seçildiğini) ve oyunu geliştirmek. Analytics verilerini reklam için kullanmayız.</td>
+        </tr>
+        <tr>
+          <td><strong>Firebase Crashlytics</strong> (Google)</td>
+          <td data-label="Ne toplar">Oyun çöktüğünde ya da bir hata olduğunda: hatanın yığın izi (stack trace), cihazın o
+            anki durumu (model, işletim sistemi, bellek ve depolama, root ya da jailbreak yapılıp yapılmadığı),
+            oyunun sürümü, rastgele bir kurulum kimliği ve hatadan hemen önceki oyun olayları.</td>
+          <td data-label="Neden">Çökmeleri ve hataları bulup düzeltmek.</td>
+        </tr>
+        <tr>
+          <td><strong>Firebase Remote Config</strong> (Google)</td>
+          <td data-label="Ne toplar">Rastgele bir kurulum kimliği; cihazınızın ülke, dil, saat dilimi ve işletim sistemi
+            sürümü bilgisi.</td>
+          <td data-label="Neden">Oyunun bazı değerlerini (örneğin bir tahtanın kuralını ya da bir etkinliğin tarihlerini)
+            güncelleme yayınlamadan ayarlamak.</td>
+        </tr>
       </tbody>
     </table>
     </div>
@@ -203,23 +261,30 @@
       bilgilerinizi hiçbir zaman görmeyiz.
     </p>
     <p>
-      Dartnival şu anda analitik ya da çökme raporlama hizmeti kullanmaz. Eklersek, kullanılmaya başlamadan önce
-      bu politikayı güncelleriz.
+      <strong>Hukuki dayanaklar.</strong> GDPR ya da benzeri bir yasanın geçerli olduğu yerlerde; kişiselleştirilmiş
+      reklamlar için ve AEA, Birleşik Krallık ve İsviçre'de Analytics için rızanıza; kişiselleştirilmemiş
+      reklamları göstermek ve ölçmek, sahteciliği önlemek, oyunun nasıl oynandığını anlamak (öteki ülkelerde
+      Analytics), çökmeleri bulup düzeltmek ve oyunun değerlerini ayarlamak için meşru menfaatimize; satın
+      almaları işlemek ve geri yüklemek için sizinle aramızdaki sözleşmeye dayanırız.
     </p>
 
     <h3>3. Seçenekleriniz</h3>
     <ul>
       <li><strong>AEA, Birleşik Krallık ve İsviçre'de rıza:</strong> reklamlar verilerinizi kullanmadan önce
-        oyun Google'ın rıza formunu gösterir (ilk oyununuzdan sonra, ana menüde). Seçiminizi istediğiniz zaman
-        <em>Ayarlar → Gizlilik seçenekleri</em>'nden değiştirebilirsiniz.</li>
+        oyun Google'ın rıza formunu gösterir; oradaki seçiminiz Firebase Analytics için de geçerlidir.
+        Seçiminizi istediğiniz zaman <em>Ayarlar → Gizlilik seçenekleri</em>'nden değiştirebilirsiniz. Rıza
+        vermezseniz Analytics, Google'ın izin modunda, cihazınızdaki kimlikleri kullanmadan çalışır.</li>
       <li><strong>iOS'ta izleme:</strong> oyun reklam tanımlayıcınızı (IDFA) kullanmadan önce izin ister: önce
-        Google kısa bir açıklama gösterir, sonra iOS sorar. Reddederseniz reklamlar izlemeye göre
-        kişiselleştirilmez. Bunu iOS Ayarlar → Gizlilik ve Güvenlik → İzleme'den değiştirebilirsiniz.</li>
+        Google kısa bir açıklama gösterir, sonra iOS sorar. Reddederseniz IDFA ne reklamlara ne Analytics'e
+        gider ve reklamlar izlemeye göre kişiselleştirilmez. Bunu iOS Ayarlar → Gizlilik ve Güvenlik →
+        İzleme'den değiştirebilirsiniz.</li>
       <li><strong>Android'de reklam kimliği:</strong> cihaz ayarlarınızdan (Google → Reklamlar ya da Gizlilik →
         Reklamlar) sıfırlayabilir ya da silebilirsiniz.</li>
       <li><strong>Ödüllü reklamlar isteğe bağlıdır:</strong> yalnızca izlemek için dokunduğunuzda oynar.</li>
       <li><strong>Reklamsız:</strong> tek seferlik bir satın alma olan Altın Davetiye, koşular arasındaki
         reklamları kaldırır ve ödülleri reklam izlemeden verir.</li>
+      <li><strong>Çökme raporları ve Remote Config</strong> seçiminizden bağımsız çalışır: reklam kimliği
+        kullanmazlar ve oyunun çalışır kalması için gereklidirler.</li>
     </ul>
     <p>
       Yasanın belirli bir veri kullanımı için rızanızı şart koştuğu durumlarda önce rızanızı alırız.
@@ -235,9 +300,11 @@
 
     <h3>5. Yurt dışına aktarım ve saklama süresi</h3>
     <p>
-      Google ve RevenueCat verileri, Amerika Birleşik Devletleri dahil olmak üzere ülkeniz dışındaki sunucularda,
-      kendi politikalarında açıklanan güvencelerle işleyebilir. Veriler yalnızca yukarıdaki amaçlar için
-      gerektiği kadar saklanır: reklam verileri Google'ın saklama politikalarına göre; satın alma kayıtları ise
+      Google (AdMob ve Firebase) ve RevenueCat verileri, Amerika Birleşik Devletleri dahil olmak üzere ülkeniz
+      dışındaki sunucularda, kendi politikalarında açıklanan güvencelerle işleyebilir. Veriler yalnızca
+      yukarıdaki amaçlar için gerektiği kadar saklanır: reklam verileri Google'ın saklama politikalarına göre;
+      Analytics'in olay verileri 14 ay, sonrasında yalnızca toplu raporlar kalır; çökme raporları 90 gün;
+      Firebase'in Remote Config için kullandığı rastgele kurulum kimliği silinene kadar; satın alma kayıtları ise
       satın almalarınızı geri yükleyebilmek ve yasal yükümlülükleri yerine getirmek için gerektiği sürece.
     </p>
 
@@ -247,8 +314,9 @@
       düzenlemeler kapsamında; verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme, silme,
       işlemeye itiraz etme ve rızanızı geri alma haklarına sahip olabilirsiniz. Oyunda hesap olmadığı için
       yukarıdaki veriler adınızla değil, yalnızca rastgele kimliklerle ve cihazınızın reklam kimliğiyle
-      ilişkilidir. Talepleriniz için aşağıdaki adrese yazabilirsiniz. Ayrıca Kişisel Verileri Koruma Kurulu'na ya
-      da bulunduğunuz ülkenin veri koruma otoritesine şikâyette bulunabilirsiniz.
+      ilişkilidir. Oyunu silmek bütün veri toplamayı durdurur. Talepleriniz için aşağıdaki adrese
+      yazabilirsiniz. Ayrıca Kişisel Verileri Koruma Kurulu'na ya da bulunduğunuz ülkenin veri koruma
+      otoritesine şikâyette bulunabilirsiniz.
     </p>
 
     <h3>7. Çocuklar</h3>
