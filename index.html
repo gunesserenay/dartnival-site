@@ -45,9 +45,10 @@
     <p class="tagline-tr" lang="tr">Gece panayırında bir dart roguelite.<br>Kuralları bozan yükseltmelerle tek bir 20'lik atış 20.000 olur.</p>
   </header>
 
-  <!-- The game as the stores show it: the same icon and name, so people find it. Before launch the store
-       pages don't exist yet, so the buttons aren't links. At launch (M4-14), turn each <span class="store">
-       into <a class="store" href="…"> with the App Store and Google Play addresses, and drop the "soon" line. -->
+  <!-- The game as the stores show it: the same icon and name, so people find it. The App Store opened
+       on 25 December 2026 in four countries. When Google Play opens (M4-14), turn its <span class="store"> into
+       <a class="store" href="https://play.google.com/store/apps/details?id=com.moonsunapp.dartnival"> and update
+       the "soon" line; at the global launch, drop that line. -->
   <div class="listing-card">
     <div class="listing">
       <img class="app-icon" src="assets/icon-256.png" width="112" height="112" alt="Dartnival app icon">
@@ -58,13 +59,23 @@
         <span class="price" lang="tr">Ücretsiz · Uygulama içi satın alım</span>
       </div>
     </div>
-    <p class="look">Look for this icon in the App Store and on Google Play.<br><span lang="tr">Mağazada bu simgeyle bulabilirsiniz.</span></p>
+    <p class="look">Look for this icon in the App Store.<br><span lang="tr">Mağazada bu simgeyle bulabilirsiniz.</span></p>
     <div class="stores">
-      <span class="store"><strong>App Store</strong></span>
+      <a class="store" id="app-store" href="https://apps.apple.com/ca/app/id6844438194"><strong>App Store</strong></a>
       <span class="store"><strong>Google Play</strong></span>
     </div>
-    <p class="soon">Coming soon for iPhone and Android · <span lang="tr">Yakında iPhone ve Android'de</span></p>
+    <p class="soon">Now in Türkiye, Canada, Australia and New Zealand. More countries and Android soon.<br><span lang="tr">Şimdi Türkiye, Kanada, Avustralya ve Yeni Zelanda'da. Öteki ülkeler ve Android yakında.</span></p>
   </div>
+  <script>
+    // A computer needs a country in the App Store's address (without one it shows "not found"): Canada's page, or
+    // Türkiye's for a Turkish browser. An iPhone or an iPad opens the App Store app, which uses the player's own country.
+    (function () {
+      var agent = navigator.userAgent || "";
+      var apple = /iPhone|iPad|iPod/.test(agent) || (/Macintosh/.test(agent) && navigator.maxTouchPoints > 1);
+      var country = apple ? "" : /^tr/i.test(navigator.language || "") ? "tr/" : "ca/";
+      document.getElementById("app-store").href = "https://apps.apple.com/" + country + "app/id6844438194";
+    })();
+  </script>
 
   <div class="features">
     <article class="feature">
@@ -112,7 +123,7 @@
 
   <div class="pamuk">
     <img src="assets/art/pamuk.png" width="96" height="96" alt="Pamuk the sheep">
-    <p class="bubble"><strong>Pamuk:</strong> The fair opens soon. See you there!<br><span lang="tr">Panayır yakında açılıyor. Orada görüşürüz!</span></p>
+    <p class="bubble"><strong>Pamuk:</strong> The fair is opening, country by country. See you there!<br><span lang="tr">Panayır ülke ülke açılıyor. Orada görüşürüz!</span></p>
   </div>
 
   <nav class="links" aria-label="Pages">
