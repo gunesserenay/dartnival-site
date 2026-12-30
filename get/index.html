@@ -17,11 +17,10 @@
 <link rel="stylesheet" href="../assets/site.css">
 <script>
   // The one link every share from the game carries (the game's "Tell a friend" and "Share"): an iPhone or an iPad
-  // goes to the App Store, an Android phone to Google Play, anything else to the home page. A store whose page isn't
-  // open yet sends its phones to the home page. The App Store opened on 25 December 2026; when Google Play opens
-  // (M4-14), set ON_GOOGLE_PLAY to true, together with the home page's Google Play button.
+  // goes to the App Store, an Android phone to Google Play, anything else to the home page. A store turned off here
+  // sends its phones to the home page. The App Store opened on 25 December 2026, Google Play by 30 December (M4-14).
   var ON_APP_STORE = true;
-  var ON_GOOGLE_PLAY = false;
+  var ON_GOOGLE_PLAY = true;
   var APP_STORE = "https://apps.apple.com/app/id6844438194";
   var GOOGLE_PLAY = "https://play.google.com/store/apps/details?id=com.moonsunapp.dartnival";
   var HOME = "../";
